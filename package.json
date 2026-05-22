@@ -1,0 +1,12 @@
+{
+  "name": "clock-app-electron",
+  "version": "1.0.0",
+  "description": "Electron version of the clock app.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^38.0.0"
+  }
+}
